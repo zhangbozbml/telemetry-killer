@@ -1,0 +1,6 @@
+id=telemetry_killer
+name=Telemetry Killer v2.4.5 (NEXUS Stage 4)
+version=v2.4.5
+versionCode=45
+author=LittleCodeSauce
+description=NEXUS Stage 4.5: boot banner auto-hide, structured cleanup preview, gentler reveal animation.
